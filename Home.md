@@ -19,6 +19,12 @@ Here is my text.
 
 ### This is a long title for a place to link to!
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 Welcome to the portfolio wiki!
 
 [lori@lorikaufman.com](mailto:lori@lorikaufman.com)
