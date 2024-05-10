@@ -13,3 +13,5 @@ Here is my text.
 ### Heading 3
 
 Welcome to the portfolio wiki!
+
+[lori@lorikaufman.com](mailto:lori@lorikaufman.com)
